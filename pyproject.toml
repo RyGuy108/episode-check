@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "episode-check"
+version = "0.1.0"
+description = "Check robot episode recordings for dropped frames and out-of-sync cameras, and measure how often people had to take over"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Ryan Shankar"}]
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+episode-check = "episodecheck.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["episodecheck*"]
