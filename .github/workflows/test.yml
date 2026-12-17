@@ -1,8 +1,9 @@
 name: test
+# Paused: GitHub won't start Actions jobs on this private repo until account
+# billing is fixed, so every push emailed a failure. Run it by hand from the
+# Actions tab, or restore the push and pull_request triggers once billing works.
 on:
-  push:
-    branches: [main]
-  pull_request:
+  workflow_dispatch:
 jobs:
   test:
     runs-on: ubuntu-latest
